@@ -292,7 +292,7 @@ function aplicarFiltros() {
 // Carrega o JSON
 async function iniciarPainel() {
     try {
-        const resposta = await fetch("./data/dados.json");
+        const resposta = await fetch("./dados.json");
 
         if (!resposta.ok) {
             throw new Error("Não foi possível carregar data/dados.json");
