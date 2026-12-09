@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranking Municipal | JUCEPI</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="identidade">
+            <div class="simbolo">PI</div>
+            <div>
+                <h1>Ranking Municipal</h1>
+                <p>Painel de acompanhamento municipal.</p>
+            </div>
+        </div>
+
+        <div class="mes-atual">NOVEMBRO / 2026</div>
+    </header>
+
+    <nav class="menu">
+        <a href="#inicio" class="ativo">Visão geral</a>
+        <a href="#indicadores">Indicadores</a>
+        <a href="#graficos">Desempenho</a>
+        <a href="#ranking">Ranking municipal</a>
+    </nav>
+
+    <main id="inicio">
+
+        <section class="introducao">
+            <h2>Painel de Desempenho Municipal</h2>
+            <p>
+                Acompanhe os indicadores e o desempenho
+                dos municípios do Estado do Piauí.
+            </p>
+        </section>
+
+        <section class="indicadores" id="indicadores">
+
+            <div class="cartao">
+                <span>Total de municípios</span>
+                <strong id="total-municipios">224</strong>
+                <small>Municípios apresentados</small>
+            </div>
+
+            <div class="cartao">
+                <span>Primeiro colocado</span>
+                <strong>OEIRAS</strong>
+                <small>93 pontos</small>
+            </div>
+
+            <div class="cartao">
+                <span>Solicitações</span>
+                <strong>0</strong>
+                <small>Solicitações atendidas</small>
+            </div>
+
+            <div class="cartao">
+                <span>Período</span>
+                <strong>NOV/26</strong>
+                <small>Relatório mensal</small>
+            </div>
+
+        </section>
+
+        <!-- GRÁFICOS -->
+        <section class="area-graficos" id="graficos">
+
+            <div class="painel painel-ranking">
+                <h3>Top 10 municípios por pontuação</h3>
+                <p>Municípios com melhor desempenho no ranking.</p>
+                <div id="grafico-ranking" class="grafico-barras">
+                    Carregando gráfico...
+                </div>
+            </div>
+
+            <div class="painel">
+                <h3>Solicitações recebidas e atendidas</h3>
+                <p>Comparativo dos 10 municípios com maior volume de solicitações.</p>
+
+                <div class="legenda-grafico">
+                    <span><i class="cor-recebidas"></i> Recebidas</span>
+                    <span><i class="cor-atendidas"></i> Atendidas</span>
+                </div>
+
+                <div id="grafico-solicitacoes" class="grafico-barras">
+                    Carregando gráfico...
+                </div>
+            </div>
+
+            <div class="painel">
+                <h3>Índice de atendimento</h3>
+                <p>Municípios com melhores percentuais de atendimento.</p>
+
+                <div id="grafico-indice" class="grafico-barras">
+                    Carregando gráfico...
+                </div>
+            </div>
+
+            <div class="painel painel-classificacao">
+                <h3>Classificação</h3>
+                <p>Critérios de pontuação do relatório.</p>
+
+                <div class="legenda">
+                    <span class="verde"></span>
+                    Verde: acima de 75
+                </div>
+
+                <div class="legenda">
+                    <span class="amarelo"></span>
+                    Amarelo: acima de 50 até 75
+                </div>
+
+                <div class="legenda">
+                    <span class="laranja"></span>
+                    Laranja: acima de 25 até 50
+                </div>
+
+                <div class="legenda">
+                    <span class="vermelho"></span>
+                    Vermelho: até 25
+                </div>
+            </div>
+
+        </section>
+
+        <!-- RANKING COMPLETO -->
+        <section class="ranking" id="ranking">
+
+            <div class="titulo-ranking">
+                <div>
+                    <h2>Ranking Municipal</h2>
+                    <p>Classificação dos municípios do Piauí</p>
+                </div>
+            </div>
+
+            <div class="filtros">
+                <input
+                    type="text"
+                    id="pesquisa"
+                    placeholder="Pesquisar município..."
+                >
+
+                <select id="filtro-classificacao">
+                    <option value="">Todas as classificações</option>
+                    <option value="verde">Verde</option>
+                    <option value="amarelo">Amarelo</option>
+                    <option value="laranja">Laranja</option>
+                    <option value="vermelho">Vermelho</option>
+                </select>
+            </div>
+
+            <div class="tabela-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>POS</th>
+                            <th>MUNICÍPIO</th>
+                            <th>DOCUMENTOS HABILITADOS</th>
+                            <th>ÍNDICE DE ATENDIMENTO</th>
+                            <th>TEMPO DE ANÁLISE</th>
+                            <th>TOTAL</th>
+                            <th>QTD. SOLICITAÇÕES</th>
+                            <th>QTD. SOLICITAÇÕES ATENDIDAS</th>
+                            <th>IND. ATENDIMENTO</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tabela-municipios">
+                        <tr>
+                            <td colspan="9">Carregando municípios...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Ranking Municipal | Novembro de 2026</p>
+        <small>Painel de acompanhamento de indicadores municipais</small>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+
+</body>
+</html>
+
